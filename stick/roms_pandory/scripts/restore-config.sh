@@ -1,4 +1,5 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-2.0-only
 # Puts the SD card's original pandory.xml back.
 SD="${SD_DIR:-$(head -n 1 /tmp/pandory_root 2>/dev/null)}"
 [ -n "$SD" ] || SD=/mnt/sdcard/pandory/

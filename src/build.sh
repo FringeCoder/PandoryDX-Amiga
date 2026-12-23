@@ -1,4 +1,5 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-2.0-only
 # Builds the small add-ons for the box (ARM Cortex-A7). Needs clang, lld and llvm-strip; no ARM libraries.
 set -e
 cd "$(dirname "$0")"

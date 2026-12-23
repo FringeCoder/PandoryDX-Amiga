@@ -1,4 +1,5 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-2.0-only
 # Builds puaenew_libretro.so: P-UAE 2.6.1 from libretro, unmodified source, for the box's old system library.
 # Needs git, make and: pip install ziglang
 set -e

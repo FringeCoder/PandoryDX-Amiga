@@ -119,6 +119,8 @@ To build them yourself, run `src/build.sh` for the add-ons (needs clang, lld and
 
 ## Credits and licences
 
+- This project is licensed under the GNU GPL version 2, see [LICENSE](LICENSE). You may use, change and share it, as long as you share your version under the same licence, with its source.
+- The menu letters in `src/font.h` come from the default bitmap font in [Pillow](https://github.com/python-pillow/Pillow) and keep their own terms.
 - [P-UAE for libretro](https://github.com/libretro/libretro-uae) by its authors, under the GNU GPL version 2. `puaenew_libretro.so` is built from commit [`7cb57ad`](https://github.com/libretro/libretro-uae/tree/7cb57adb4b83f7d00c02c34f84a400afd4d0613e) with `src/build-puaenew.sh`. The licence is in [licenses/libretro-uae-COPYING](licenses/libretro-uae-COPYING).
 - PandoryDX by [Team Pandory](https://github.com/TeamPandory).
 

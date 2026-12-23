@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: GPL-2.0-only
+ * Copyright (C) 2026 FringeCoder */
 /* Add-on between RetroArch and the Amiga emulator (PUAE) on the Pandora Box DX. Everything is passed on, except:
  *  - cabinet buttons (wired as keyboard letters) are not typed on the Amiga
  *  - a small settings menu: hold D and E together for about a second. Choices are kept per game on the stick.

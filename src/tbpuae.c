@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: GPL-2.0-only
+ * Copyright (C) 2026 FringeCoder */
 /* Trackball add-on for the Amiga emulator (PUAE) on the Pandora Box DX.
  * Sits between RetroArch and puae_libretro.so, asks the trackball board for movement once per frame
  * and hands the real distance to the emulator as a mouse. Everything else is passed on unchanged.

@@ -1,4 +1,5 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-2.0-only
 # Run this from the game menu. It copies the Amiga add-ons from the USB stick to the SD card
 # and changes only the Amiga lines in the box's own pandory.xml.
 # The first run keeps the original file as pandory.xml.original (see restore-config.sh).
