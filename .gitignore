@@ -1,0 +1,7 @@
+stick/roms_pandory/bios/
+*.adf
+*.zip
+*.hdf
+*.lha
+install-log.txt
+amiga-settings/

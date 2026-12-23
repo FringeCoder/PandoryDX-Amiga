@@ -1,0 +1,8 @@
+speed=100
+slowwait=1
+flipx=0
+flipy=0
+
+speed: 100 is normal, 200 is twice as fast, 50 is half.
+slowwait: leave at 1. Higher values (up to 25) only make the pointer react later.
+Set flipx or flipy to 1 to reverse left/right or up/down.
